@@ -1,0 +1,22 @@
+{
+  "name": "flowforge",
+  "version": "1.1.0",
+  "description": "Kod yazmadan görsel workflow otomasyonu oluşturma platformu",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node scripts/smoke.js",
+    "reset-admin": "node scripts/reset-admin.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.5.0",
+    "express": "^4.21.1",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.16"
+  }
+}
